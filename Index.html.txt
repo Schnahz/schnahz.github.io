@@ -1,0 +1,77 @@
+﻿Index.html
+
+
+
+
+html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport"="width=device-width, initial-scale=1.0">
+  <title>Let's Learn Some 中文 / ZhongWen I Know We Can</title>
+  <style>
+    :root { --bg: #fafafa; --text: #222; --muted: #666; --accent: #c0392b; }
+    * { box-sizing: border-box; }
+    body {
+      font-family: system-ui, -apple-system, sans-serif;
+      line-height: 1.6;
+      max-width: 700px;
+      margin: 0 auto;
+      padding: 2rem 1rem;
+      background: var(--bg);
+      color: var(--text);
+    }
+    header { margin-bottom: 2rem; }
+    h1 { margin-bottom: 0.25rem; }
+    .subtitle { color: var(--muted); margin-top: 0; }
+    article {
+      border-top: 1px solid #ddd;
+      padding-top: 1.5rem;
+      margin-top: 1.5rem;
+    }
+    .date { font-weight: bold; color: var(--accent); }
+    .tag {
+      display: inline-block;
+      background: #eee;
+      padding: 0.1rem 0.5rem;
+      border-radius: 4px;
+      font-size: 0.8rem;
+      margin-right: 0.5rem;
+    }
+    footer { margin-top: 3rem; color: var(--muted); font-size: 0.9rem; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Let's Learn Some 中文/ Zhongwen I Know We Can</h1>
+    <p class="subtitle">Just Another Guide Through the Mandarin Jungle</p>
+    <p>Goal: [Have some 真实的 / Zhen4shi1 de fun.</p>
+  </header>
+
+
+  <main>
+    <!-- Copy this article block for each new entry. Newest at top. -->
+    <article>
+      <div class="date">2026-09-17</div>
+      <h2>First entry: Starting out</h2>
+      <p><span class="tag">Speaking</span> Practiced tones with <em>mā, má, mǎ, mà</em>. Recorded myself and it was rough but recognizable.</p>
+      <p><strong>What I can say now:</strong> Nǐ hǎo, wǒ jiào [name].</p>
+      <p><strong>Next:</strong> Learn 10 survival phrases and practice daily for 10 minutes.</p>
+    </article>
+
+
+    <article>
+      <div class="date">2026-09-16</div>
+      <h2>Why I'm learning Chinese</h2>
+      <p>I want to talk with [friend/colleagues/travel]. Starting from zero.</p>
+    </article>
+  </main>
+
+
+  <footer>
+    <p>Built by hand. Last updated: 2026-09-17.</p>
+  </footer>
+</body>
+</html>
+```
