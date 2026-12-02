@@ -45,7 +45,7 @@ html
 <body>
   <header>
     <h1>Let's Learn Some 中文/ Zhongwen I Know We Can</h1>
-    <p class="subtitle">Just Another Guide Through the Mandarin Jungle</p>
+    <p class="subtitle">Yet Another Guide Through the Mandarin Jungle</p>
     <p>Goal: [Have some 真实的 / Zhen4shi1 de fun.</p>
   </header>
 
